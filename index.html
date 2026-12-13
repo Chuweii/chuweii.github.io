@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨偉 Chu Wei｜Senior Mobile Engineer</title>
+<meta name="description" content="以 iOS 為主力，也開發 Android、Web 與後端。走過四個平台，點亮極光。">
+<!-- 不讓搜尋引擎收錄；想公開曝光時刪除下面這行 -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0E2A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="巨偉 Chu Wei｜Senior Mobile Engineer">
+<meta property="og:description" content="以 iOS 為主力，也開發 Android、Web 與後端。">
+<meta property="og:image" content="https://chuweii.github.io/images/og.png">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Cubic_11.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="scene.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#resume">跳到履歷內容</a>
+
+<header class="scene" id="scene">
+  <canvas id="world" tabindex="0" aria-label="像素風互動場景。用左右方向鍵移動角色，走到 iOS、Android、Web、Backend 四個站點，點亮極光。"></canvas>
+  <div class="over">
+    <div class="wrap">
+      <nav aria-label="主要連結">
+        <a href="#resume">直接看履歷</a>
+        <a href="https://github.com/Chuweii">GitHub</a>
+        <a href="https://medium.com/@kyoii377">Medium</a>
+      </nav>
+      <h1>巨偉 <br>Senior Mobile Engineer</h1>
+      <p class="print-only">以 iOS 為主力，具備 Android、Web 與後端開發經驗<br>kyoii377@gmail.com ｜ github.com/Chuweii ｜ medium.com/@kyoii377 ｜ 台中</p>
+    </div>
+  </div>
+</header>
+<div class="aurora" aria-hidden="true"></div>
+
+<main>
+<section class="platforms band-b" aria-label="四個平台">
+  <div class="wrap">
+    <div class="bar">
+      <div class="stops">
+        <button class="px" data-go="ios" aria-pressed="true">iOS</button>
+        <button class="px" data-go="android" aria-pressed="false">Android</button>
+        <button class="px" data-go="web" aria-pressed="false">Web</button>
+        <button class="px" data-go="be" aria-pressed="false">Backend</button>
+      </div>
+      <div class="progress" role="status">
+        <span class="cells" aria-hidden="true"><i data-cell="ios"></i><i data-cell="android"></i><i data-cell="web"></i><i data-cell="be"></i></span>
+        <span id="status">已點亮 0 / 4 個平台</span>
+      </div>
+    </div>
+
+    <div class="panels">
+      <article class="panel ios" data-panel="ios">
+        <h2 class="sr">iOS</h2>
+        <div><p class="fig">37.9%</p><p class="cap">共用核心模組的測試覆蓋率，原本趨近於 0</p></div>
+        <ul><li>負責三個 App 的共用核心模組，設計 SwiftUI 與 UIKit 並存架構</li><li>重建 CI/CD，四個月完成 39 次自動建置，節省約 20–39 小時</li><li>建立 AI 協作開發規範，規範化後共用模組的單月活躍貢獻者由 2–3 人增至 8 人</li></ul>
+      </article>
+      <article class="panel android" data-panel="android">
+        <h2 class="sr">Android</h2>
+        <div><p class="fig">3 個 App</p><p class="cap">參與開發、維護與發版</p></div>
+        <ul><li>以 Kotlin 在共用模組開發功能，並撰寫單元測試</li><li>在 iOS、Android、Web 三端開發圖片比例顯示，統一顯示規則</li><li>完成 Kotlin Multiplatform 技術驗證，讓三端共用同一套業務規則</li></ul>
+      </article>
+      <article class="panel web" data-panel="web">
+        <h2 class="sr">Web</h2>
+        <div><p class="fig">4 個月</p><p class="cap">從建立專案到正式上線</p><a class="px visit" href="https://windoc.ai" target="_blank" rel="noopener">逛逛 windoc.ai</a></div>
+        <ul><li>從零獨立開發醫師搜尋與 AI 諮詢平台「問醫聲 WinDoc」的前端</li><li>12 個功能在設計定稿前先行開發，沒有一次需要重做流程</li><li>實作 Google / LINE 登入、AI 對話推薦卡與即時搜尋</li></ul>
+      </article>
+      <article class="panel be" data-panel="be">
+        <h2 class="sr">Backend</h2>
+        <div><p class="fig">5 次</p><p class="cap">切換正式 API，皆零重寫</p></div>
+        <ul><li>以 Go 開發後端 API</li><li>在 Next.js BFF 層實作登入 session 驗證與請求驗證</li><li>後端未就緒時先以 mock 跑通完整流程</li></ul>
+      </article>
+    </div>
+    <p class="hint">滑過天空可以撥動極光，點天空會有流星，點地面我就走過去。也可以用鍵盤的左右方向鍵。iOS、Android、Web 都點亮後，地上會亮起代表 KMP 的連線。</p>
+  </div>
+</section>
+
+<section class="band-a about">
+  <div class="wrap">
+    <h2>關於我</h2>
+    <p>我是以 iOS 為主力的跨平台工程師，有 4 年以上 iOS 開發經驗。擅長在交付功能的同時，找出拖慢團隊的問題，並建立能長期運作的解法。</p>
+    <p>轉職工程師前，我做過對日業務與人力資源顧問。這段經歷讓我習慣先理解對方的需求，再用對方聽得懂的方式溝通，也是我和 PM、設計與後端合作時的優勢。</p>
+  </div>
+</section>
+
+<section class="band-b shelf">
+  <div class="wrap">
+    <h2>道具欄</h2>
+    <div class="shelf-row">
+      <ul class="slots" id="slots">
+        <li class="ios"><b aria-hidden="true">Sw</b><h3>Swift / SwiftUI</h3><p>4 年以上的主力語言。設計 SwiftUI 與 UIKit 並存架構，團隊不必重寫舊程式就能逐步採用。</p></li>
+        <li class="ios"><b aria-hidden="true">OC</b><h3>Objective-C</h3><p>在易遊網負責混合專案，把 Objective-C 程式重構為 Swift。</p></li>
+        <li class="ios"><b aria-hidden="true">測</b><h3>TDD / BDD</h3><p>主辦 TDD Workshop，帶測試的功能 commit 由 8% 提升至 36%。</p></li>
+        <li class="ios"><b aria-hidden="true">CI</b><h3>CI/CD</h3><p>從 lint、單元測試到 TestFlight 與 App Store，測試通過才可發版。</p></li>
+        <li class="android"><b aria-hidden="true">Kt</b><h3>Kotlin</h3><p>在三個 Android App 的共用模組開發功能並撰寫單元測試。</p></li>
+        <li class="android"><b aria-hidden="true">KM</b><h3>Kotlin Multiplatform</h3><p>以追蹤功能完成三端技術驗證，比較兩種共用做法並評估 SKIE。</p></li>
+        <li class="web"><b aria-hidden="true">Nx</b><h3>Next.js / React</h3><p>從建立專案開始主導網站前端，四個月內正式上線。</p></li>
+        <li class="web"><b aria-hidden="true">TS</b><h3>TypeScript</h3><p>用在網站前端與 BFF，涵蓋登入、AI 諮詢與醫師搜尋。</p></li>
+        <li class="be"><b aria-hidden="true">Go</b><h3>Go</h3><p>有使用 Go 開發後端 API 的實務經驗。</p></li>
+        <li class="be"><b aria-hidden="true">AI</b><h3>AI 協作開發</h3><p>建立 8 份 CLAUDE.md 規則檔與 Figma 讀圖 skill，讓 AI 與工程師遵循同一套規範。</p></li>
+        <li class="be"><b aria-hidden="true">日</b><h3>日文 N1</h3><p>做過對日業務，具口譯與翻譯經驗。</p></li>
+      </ul>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-a resume" id="resume">
+  <div class="wrap">
+    <div class="title-row"><h2>經歷</h2><button class="px small" id="print" type="button">列印或存成 PDF</button></div>
+
+    <article class="job ios">
+      <h3><span class="year">2026</span><span class="co">醫知彼科技（Penpeer）</span><span class="role">Senior iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">2026/1 – 仍在職，台北市</p>
+        <p>以 iOS 為主力，負責三個 App 共用核心模組與產品功能的開發，同時參與 Android、Web 與後端開發。</p>
+        <h4>iOS：架構、測試與產品功能</h4>
+        <ul>
+          <li>設計 SwiftUI 與 UIKit 並存架構，分離導航、呈現與業務邏輯，讓團隊不必重寫舊程式就能逐步採用 SwiftUI</li>
+          <li>制定 iOS 測試規範（Swift Testing、BDD），主辦全產品團隊 TDD Workshop；共用核心模組的測試覆蓋率由趨近 0 提升至 <strong>37.9%</strong></li>
+          <li>帶測試的功能 commit 比例由 <strong>8% 提升至 36%</strong>，並帶動兩位非 iOS 背景成員從零寫出共 245 個測試案例</li>
+          <li>開發帳號密碼登入與追蹤功能；將硬編碼顏色遷移至語意化 design token，<strong>三個 App 同步上線 Dark Mode</strong></li>
+        </ul>
+        <h4>iOS：CI/CD 自動化</h4>
+        <ul>
+          <li>重建 iOS CI/CD，串接 lint、單元測試、TestFlight 與 App Store 上傳，測試通過才可發版</li>
+          <li>四個月完成 <strong>39 次自動建置，節省約 20–39 小時</strong>人工作業，版號與憑證疏失為 0</li>
+          <li>共用模組發版頻率由每月平均 2.4 次提升至 <strong>5.3 次</strong></li>
+        </ul>
+        <h4>Android 與 Kotlin Multiplatform</h4>
+        <ul>
+          <li>參與三個 Android App 的開發與維護，在共用模組以 Kotlin 開發功能並撰寫單元測試，也執行版本更新及發版</li>
+          <li>在 iOS、Android、Web 三端開發貼文與留言圖片的比例顯示功能，統一三端的顯示規則</li>
+          <li>以追蹤功能完成 KMP 技術驗證：將業務規則抽成 Kotlin 共用模組，串接三端，並以共用測試案例驗證規則一致</li>
+        </ul>
+        <h4>Web：問醫聲 WinDoc（Next.js / React / TypeScript），<a href="https://windoc.ai" target="_blank" rel="noopener">windoc.ai</a></h4>
+        <ul>
+          <li>從零獨立開發醫師搜尋與 AI 諮詢平台的前端，<strong>四個月內正式上線</strong>，涵蓋會員登入、AI 諮詢、醫師搜尋與醫師品牌頁</li>
+          <li>12 個功能在設計定稿前先行開發，後續只調整外觀，沒有一次需要重做流程</li>
+          <li>改善班表編輯效能，並修復 iOS 快速連點漏選，補上回歸測試</li>
+          <li>獨立完成 App 內嵌 WebView 與 deep link 整合</li>
+        </ul>
+        <h4>Backend：API 與 BFF（Go / Next.js）</h4>
+        <ul>
+          <li>以 Go 開發後端 API</li>
+          <li>在 Next.js BFF 層實作 API 串接、登入 session 驗證與請求驗證，並防範 open redirect</li>
+          <li>後端未就緒時以 mock 跑通完整流程，之後五次切換正式 API 皆零重寫</li>
+        </ul>
+        <h4>AI 協作開發流程</h4>
+        <ul>
+          <li>建立 8 份、約 1,100 行的 CLAUDE.md 規則集，讓 AI 與工程師遵循同一套架構、測試與 Git 規範</li>
+          <li>撰寫 Figma 讀圖 skill 並上架公司 marketplace；建立 spec 驅動開發流程，後續由團隊製成正式 skill 沿用</li>
+          <li>規範化後，共用模組的單月活躍貢獻者由 2–3 人增至 <strong>8 人</strong></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job android">
+      <h3><span class="year">2023</span><span class="co">歐瑞璽瑞錶</span><span class="role">iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">2023/8 – 2026/1，台中市</p>
+        <p>瑞士錶商子公司，負責內部銷售系統 App，涵蓋庫存管理、付款、分期付款、訂單及收發貨。</p>
+        <ul>
+          <li>開發分期付款功能與登入系統</li>
+          <li>重構 Tab Bar、照片瀏覽器、Shipment 出貨系統等重要功能</li>
+          <li>導入 CI Pipeline 自動化部署流程（Codemagic、Fastlane），並採用 TCA 架構</li>
+          <li>建立 Universal Link 跳轉機制與 Push Notification（Azure Notification Hub）</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job web">
+      <h3><span class="year">2022</span><span class="co">易遊網旅行社</span><span class="role">iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">2022/10 – 2023/8，台北市</p>
+        <ul>
+          <li>重構並開發國外旅遊商品展示頁面，提升使用者瀏覽體驗</li>
+          <li>將 Objective-C 程式重構為 Swift，提升開發與維護效率</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job be">
+      <h3><span class="year">2019</span><span class="co">東產</span><span class="role">Sales Manager</span></h3>
+      <div class="body">
+        <p class="when">2019/4 – 2022/10</p>
+        <ul>
+          <li>代理日本產品，擔任台灣客戶與日本之間的窗口，具日文口譯與翻譯經驗</li>
+          <li>負責電子材料、工業用薄膜與紙類產品的國外業務，維繫既有客戶並開發新客戶</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job be">
+      <h3><span class="year">2018</span><span class="co">台灣英創管理顧問</span><span class="role">Sales Consultant</span></h3>
+      <div class="body">
+        <p class="when">2018/2 – 2019/3，台北市</p>
+        <ul>
+          <li>負責客戶開發、人事招募、教育訓練與求職者職涯諮詢</li>
+          <li>完成日商咖樂迪來台的人員招募，成功招募約 30 人</li>
+        </ul>
+      </div>
+    </article>
+
+    <div class="facts">
+      <section>
+        <h2>專長</h2>
+        <dl>
+          <dt>iOS</dt><dd>Swift、SwiftUI、UIKit、Objective-C、Combine</dd>
+          <dt>Android</dt><dd>Kotlin、Kotlin Multiplatform</dd>
+          <dt>Web</dt><dd>Next.js、React、TypeScript</dd>
+          <dt>Backend</dt><dd>Go、Next.js BFF、RESTful API</dd>
+          <dt>架構</dt><dd>MVVM、TCA、Clean Architecture、SOLID</dd>
+          <dt>測試</dt><dd>TDD / BDD、Swift Testing、UI Test、Quick &amp; Nimble、ViewInspector</dd>
+          <dt>CI/CD</dt><dd>Fastlane、Codemagic、TestFlight / App Store 自動化發布</dd>
+          <dt>AI 協作</dt><dd>Claude Code、CLAUDE.md 規則設計、skill 開發、spec 驅動開發</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>學歷與語言</h2>
+        <dl>
+          <dt>學歷</dt><dd>輔仁大學 日本語文學系 學士，2013 – 2017</dd>
+          <dt>日文</dt><dd>精通，JLPT N1</dd>
+          <dt>英文</dt><dd>中等，TOEIC 630</dd>
+          <dt>作品</dt><dd><a href="https://windoc.ai" target="_blank" rel="noopener">問醫聲 WinDoc，windoc.ai（Web）</a><br><a href="https://github.com/Chuweii/Movie-Trailer">Movie-Trailer（iOS）</a></dd>
+        </dl>
+      </section>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>下一站，一起做點什麼？</p>
+    <a class="px" href="mailto:kyoii377@gmail.com">寫信給我</a>
+  </div>
+</footer>
+</body>
+</html>
