@@ -2,6 +2,7 @@
   const { H, G, COL, KEYS, paint } = Scene;
   const $ = (q, el = document) => el.querySelector(q);
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
+  const en = document.documentElement.lang === 'en';
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
   /* ---------- 平台面板與進度 ---------- */
@@ -14,7 +15,9 @@
     lit[k] = true;
     $(`[data-cell=${k}]`).classList.add('on');
     const n = KEYS.filter((q) => lit[q]).length;
-    $('#status').textContent = n === 4 ? '極光全開！' : `已點亮 ${n} / 4 個平台`;
+    $('#status').textContent = n === 4
+      ? (en ? 'Full aurora!' : '極光全開！')
+      : (en ? `${n} of 4 platforms lit` : `已點亮 ${n} / 4 個平台`);
   };
 
   /* ---------- 場景 ---------- */

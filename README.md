@@ -1,10 +1,12 @@
 # 點亮極光｜我的履歷網站
 
-**👉 https://chuweii.github.io**
+**👉 https://chuweii.github.io** ｜ [English version](https://chuweii.github.io/en/)
 
 ![像素風的極光夜景，四個站點分別是 iOS、Android、Web 和 Backend](images/og.png)
 
 一份可以玩的履歷。帶著像素小人走過 iOS、Android、Web、Backend 四個站點，每點亮一站，天空就多一道極光。
+
+> **In English:** a playable résumé. Walk a pixel character past the iOS, Android, Web and Backend stops, and each one you reach adds a band of light to the aurora. Plain HTML, CSS and JavaScript, no framework.
 
 趕時間的話，按右上角的「直接看履歷」，也可以存成兩頁的 A4 PDF。
 
@@ -28,7 +30,8 @@
 
 | 檔案 | 內容 |
 |---|---|
-| `index.html` | 履歷內容 |
+| `index.html` | 中文履歷 |
+| `en/index.html` | 英文履歷 |
 | `style.css` | 版面與列印樣式 |
 | `scene.js` | 像素場景繪製 |
 | `main.js` | 互動與動畫 |

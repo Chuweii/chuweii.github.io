@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chu Wei (Weber) | Senior Mobile Engineer</title>
+<meta name="description" content="iOS first, with hands-on Android, web and back-end work. Walk past four platforms and light up the aurora.">
+<!-- Keeps search engines away; delete the next line to be listed -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0E2A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chu Wei (Weber) | Senior Mobile Engineer">
+<meta property="og:description" content="iOS first, with hands-on Android, web and back-end work.">
+<meta property="og:image" content="https://chuweii.github.io/images/og.png">
+<link rel="alternate" hreflang="zh-Hant" href="https://chuweii.github.io/">
+<link rel="alternate" hreflang="en" href="https://chuweii.github.io/en/">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/Cubic_11.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../scene.js" defer></script>
+<script src="../main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#resume">Skip to résumé</a>
+
+<header class="scene" id="scene">
+  <canvas id="world" tabindex="0" aria-label="Interactive pixel-art scene. Use the left and right arrow keys to walk to the iOS, Android, Web and Backend stops and light up the aurora."></canvas>
+  <div class="over">
+    <div class="wrap">
+      <nav aria-label="Main links">
+        <a href="#resume">Résumé</a>
+        <a href="https://github.com/Chuweii">GitHub</a>
+        <a href="https://medium.com/@kyoii377">Medium</a>
+        <a href="../" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+      </nav>
+      <h1>Chu Wei (Weber)<span class="print-only-inline">, </span><br>Senior Mobile Engineer</h1>
+      <p class="print-only">iOS first, with hands-on Android, web and back-end experience<br>kyoii377@gmail.com | github.com/Chuweii | medium.com/@kyoii377 | Taichung, Taiwan</p>
+    </div>
+  </div>
+</header>
+<div class="aurora" aria-hidden="true"></div>
+
+<main>
+<section class="platforms band-b" aria-label="Four platforms">
+  <div class="wrap">
+    <div class="bar">
+      <div class="stops">
+        <button class="px" data-go="ios" aria-pressed="true">iOS</button>
+        <button class="px" data-go="android" aria-pressed="false">Android</button>
+        <button class="px" data-go="web" aria-pressed="false">Web</button>
+        <button class="px" data-go="be" aria-pressed="false">Backend</button>
+      </div>
+      <div class="progress" role="status">
+        <span class="cells" aria-hidden="true"><i data-cell="ios"></i><i data-cell="android"></i><i data-cell="web"></i><i data-cell="be"></i></span>
+        <span id="status">0 of 4 platforms lit</span>
+      </div>
+    </div>
+
+    <div class="panels">
+      <article class="panel ios" data-panel="ios">
+        <h2 class="sr">iOS</h2>
+        <div><p class="fig">37.9%</p><p class="cap">test coverage in the shared core module, up from near zero</p></div>
+        <ul><li>Maintain the core module shared by three apps, and designed an architecture where SwiftUI and UIKit coexist</li><li>Rebuilt CI/CD: 39 automated builds in four months, saving roughly 20–39 hours</li><li>Set the team’s AI-assisted development rules, after which monthly active contributors to the shared module grew from 2–3 to 8</li></ul>
+      </article>
+      <article class="panel android" data-panel="android">
+        <h2 class="sr">Android</h2>
+        <div><p class="fig">3 apps</p><p class="cap">developed, maintained and released with the team</p></div>
+        <ul><li>Build features and unit tests in Kotlin in the shared module</li><li>Built aspect-ratio image display on iOS, Android and web with one set of layout rules</li><li>Completed a Kotlin Multiplatform proof of concept that shares business rules across all three</li></ul>
+      </article>
+      <article class="panel web" data-panel="web">
+        <h2 class="sr">Web</h2>
+        <div><p class="fig">4 months</p><p class="cap">from empty project to production</p><a class="px visit" href="https://windoc.ai" target="_blank" rel="noopener">Visit windoc.ai</a></div>
+        <ul><li>Built the front end of WinDoc, a doctor search and AI health consultation platform, single-handedly from scratch</li><li>Started 12 features before their designs were final, and none needed its flow reworked</li><li>Implemented Google and LINE sign-in, doctor cards in AI chat, and live search</li></ul>
+      </article>
+      <article class="panel be" data-panel="be">
+        <h2 class="sr">Backend</h2>
+        <div><p class="fig">Zero</p><p class="cap">rewrites across five cutovers to live APIs</p></div>
+        <ul><li>Build back-end APIs in Go</li><li>Implemented session and request validation in a Next.js BFF layer</li><li>Used mocks to get full flows running before the back end was ready</li></ul>
+      </article>
+    </div>
+    <p class="hint">Move across the sky to bend the aurora, click it for a shooting star, or click the ground and I’ll walk there. The left and right arrow keys work too. Light up iOS, Android and Web, and a line on the ground lights up for KMP.</p>
+  </div>
+</section>
+
+<section class="band-a about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I’m a mobile engineer with more than four years of iOS experience who also works across Android, web and back end. While shipping features, I look for what slows the team down and build fixes that last.</p>
+    <p>Before engineering, I worked in sales with Japanese suppliers and in recruitment consulting. It taught me to understand what people need first, then explain things in their terms, which helps every day with PMs, designers and back-end engineers.</p>
+  </div>
+</section>
+
+<section class="band-b shelf">
+  <div class="wrap">
+    <h2>Inventory</h2>
+    <div class="shelf-row">
+      <ul class="slots" id="slots">
+        <li class="ios"><b aria-hidden="true">Sw</b><h3>Swift / SwiftUI</h3><p>My main language for more than four years. I designed an architecture that lets the team adopt SwiftUI step by step without rewriting UIKit code.</p></li>
+        <li class="ios"><b aria-hidden="true">OC</b><h3>Objective-C</h3><p>Worked on a mixed codebase at ezTravel, refactoring Objective-C into Swift.</p></li>
+        <li class="ios"><b aria-hidden="true">TD</b><h3>TDD / BDD</h3><p>Ran a TDD workshop. Feature commits that ship with tests rose from 8% to 36%.</p></li>
+        <li class="ios"><b aria-hidden="true">CI</b><h3>CI/CD</h3><p>From lint and unit tests to TestFlight and the App Store. Nothing ships unless tests pass.</p></li>
+        <li class="android"><b aria-hidden="true">Kt</b><h3>Kotlin</h3><p>Build features and unit tests in the module shared by three Android apps.</p></li>
+        <li class="android"><b aria-hidden="true">KM</b><h3>Kotlin Multiplatform</h3><p>Ran a three-platform proof of concept on the follow feature, comparing two ways to share code and evaluating SKIE.</p></li>
+        <li class="web"><b aria-hidden="true">Nx</b><h3>Next.js / React</h3><p>Built a website’s front end from an empty project and took it to production in four months.</p></li>
+        <li class="web"><b aria-hidden="true">TS</b><h3>TypeScript</h3><p>Used across the front end and BFF for sign-in, AI consultation and doctor search.</p></li>
+        <li class="be"><b aria-hidden="true">Go</b><h3>Go</h3><p>Hands-on experience building back-end APIs in Go.</p></li>
+        <li class="be"><b aria-hidden="true">AI</b><h3>AI-assisted development</h3><p>Wrote eight CLAUDE.md rule files and a Figma-reading skill, so AI and engineers follow the same standards.</p></li>
+        <li class="be"><b aria-hidden="true">N1</b><h3>Japanese, JLPT N1</h3><p>Worked in sales with Japanese suppliers, with interpreting and translation experience.</p></li>
+      </ul>
+      <div class="detail" id="detail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band-a resume" id="resume">
+  <div class="wrap">
+    <div class="title-row"><h2>Experience</h2><button class="px small" id="print" type="button">Print or save as PDF</button></div>
+
+    <article class="job ios">
+      <h3><span class="year">2026</span><span class="co">Penpeer</span><span class="role">Senior iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">Jan 2026 – present, Taipei</p>
+        <p>Build the shared core module and product features for three iOS apps at a healthcare technology company, and contribute to Android, web and back end.</p>
+        <h4>iOS: architecture, testing and product</h4>
+        <ul>
+          <li>Designed an architecture where SwiftUI and UIKit coexist, separating navigation, presentation and business logic so the team can adopt SwiftUI without rewriting existing code</li>
+          <li>Set the iOS testing standards (Swift Testing, BDD) and ran a TDD workshop for the whole product team; coverage in the shared core module rose from near zero to <strong>37.9%</strong></li>
+          <li>Raised the share of feature commits that include tests from <strong>8% to 36%</strong>, and helped two teammates without an iOS background write 245 test cases from scratch</li>
+          <li>Built password sign-in and the follow feature; moved hard-coded colors to semantic design tokens, <strong>launching Dark Mode in three apps at once</strong></li>
+        </ul>
+        <h4>iOS: CI/CD</h4>
+        <ul>
+          <li>Rebuilt iOS CI/CD across lint, unit tests, TestFlight and App Store upload, with tests as the release gate</li>
+          <li>Ran <strong>39 automated builds in four months, saving roughly 20–39 hours</strong> of manual work, with no version or certificate mistakes</li>
+          <li>Increased shared-module releases from an average of 2.4 to <strong>5.3 per month</strong></li>
+        </ul>
+        <h4>Android and Kotlin Multiplatform</h4>
+        <ul>
+          <li>Contribute to three Android apps: build features and unit tests in Kotlin in the shared module, and handle version updates and releases</li>
+          <li>Built aspect-ratio display for post and comment images on iOS, Android and web, using the same rules on all three</li>
+          <li>Completed a KMP proof of concept on the follow feature: moved business rules into a shared Kotlin module, connected all three platforms, and checked consistency with shared test cases</li>
+        </ul>
+        <h4>Web: WinDoc (Next.js / React / TypeScript), <a href="https://windoc.ai" target="_blank" rel="noopener">windoc.ai</a></h4>
+        <ul>
+          <li>Built the front end of a doctor search and AI health consultation platform single-handedly from scratch, <strong>reaching production in four months</strong>, covering sign-in, AI consultation, doctor search and doctor profile pages</li>
+          <li>Started 12 features before their designs were final; later changes were visual only, with no flow reworked</li>
+          <li>Improved schedule-editing performance, fixed missed taps during fast input on iOS, and added regression tests</li>
+          <li>Independently delivered the in-app WebView and deep link integration</li>
+        </ul>
+        <h4>Back end: APIs and BFF (Go / Next.js)</h4>
+        <ul>
+          <li>Build back-end APIs in Go</li>
+          <li>Implemented API integration, session validation and request validation in a Next.js BFF layer, and guarded against open redirects</li>
+          <li>Used mocks to run full flows before the back end was ready, then made five cutovers to live APIs with zero rewrites</li>
+        </ul>
+        <h4>AI-assisted development</h4>
+        <ul>
+          <li>Wrote a CLAUDE.md rule set of eight files and about 1,100 lines, so AI and engineers follow the same architecture, testing and Git standards</li>
+          <li>Wrote a Figma-reading skill published on the company marketplace, and a spec-driven workflow the team later turned into an official skill</li>
+          <li>After the rules were in place, monthly active contributors to the shared module grew from 2–3 to <strong>8</strong></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job android">
+      <h3><span class="year">2023</span><span class="co">HORAGE Taiwan</span><span class="role">iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">Aug 2023 – Jan 2026, Taichung</p>
+        <p>Subsidiary of a Swiss watchmaker. Built the internal sales app covering inventory, payments, installments, orders, and shipping and receiving.</p>
+        <ul>
+          <li>Built installment payments and the sign-in system</li>
+          <li>Refactored key features including the tab bar, photo viewer and shipment system</li>
+          <li>Introduced an automated CI pipeline (Codemagic, Fastlane) and adopted TCA</li>
+          <li>Set up Universal Links and push notifications (Azure Notification Hub)</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job web">
+      <h3><span class="year">2022</span><span class="co">ezTravel</span><span class="role">iOS Developer</span></h3>
+      <div class="body">
+        <p class="when">Oct 2022 – Aug 2023, Taipei</p>
+        <ul>
+          <li>Refactored and built product pages for overseas travel, improving the browsing experience</li>
+          <li>Refactored Objective-C code into Swift, making it faster to develop and maintain</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job be">
+      <h3><span class="year">2019</span><span class="co">Tokyo Sangyo Yoshi Co., Ltd.</span><span class="role">Sales Manager</span></h3>
+      <div class="body">
+        <p class="when">Apr 2019 – Oct 2022</p>
+        <ul>
+          <li>Represented Japanese products in Taiwan as the contact between local customers and Japan, including interpreting and translation</li>
+          <li>Handled international sales of electronic materials, industrial films and paper products, serving existing customers and winning new ones</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="job be">
+      <h3><span class="year">2018</span><span class="co">PERSOLKELLY Taiwan</span><span class="role">Sales Consultant</span></h3>
+      <div class="body">
+        <p class="when">Feb 2018 – Mar 2019, Taipei</p>
+        <ul>
+          <li>Handled client development, recruitment, training and career consulting for job seekers</li>
+          <li>Recruited about 30 people for the Taiwan launch of Japanese retailer KALDI COFFEE FARM</li>
+        </ul>
+      </div>
+    </article>
+
+    <div class="facts">
+      <section>
+        <h2>Skills</h2>
+        <dl>
+          <dt>iOS</dt><dd>Swift, SwiftUI, UIKit, Objective-C, Combine</dd>
+          <dt>Android</dt><dd>Kotlin, Kotlin Multiplatform</dd>
+          <dt>Web</dt><dd>Next.js, React, TypeScript</dd>
+          <dt>Back end</dt><dd>Go, Next.js BFF, RESTful APIs</dd>
+          <dt>Architecture</dt><dd>MVVM, TCA, Clean Architecture, SOLID</dd>
+          <dt>Testing</dt><dd>TDD / BDD, Swift Testing, UI tests, Quick &amp; Nimble, ViewInspector</dd>
+          <dt>CI/CD</dt><dd>Fastlane, Codemagic, automated TestFlight and App Store releases</dd>
+          <dt>AI</dt><dd>Claude Code, CLAUDE.md rule design, skill authoring, spec-driven development</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Education and languages</h2>
+        <dl>
+          <dt>Degree</dt><dd>BA in Japanese, Fu Jen Catholic University, 2013 – 2017</dd>
+          <dt>Chinese</dt><dd>Native</dd>
+          <dt>Japanese</dt><dd>Fluent, JLPT N1</dd>
+          <dt>English</dt><dd>Intermediate</dd>
+          <dt>Projects</dt><dd><a href="https://windoc.ai" target="_blank" rel="noopener">WinDoc, windoc.ai (web)</a><br><a href="https://github.com/Chuweii/Movie-Trailer">Movie-Trailer (iOS)</a></dd>
+        </dl>
+      </section>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Next stop: shall we build something?</p>
+    <a class="px" href="mailto:kyoii377@gmail.com">Email me</a>
+  </div>
+</footer>
+</body>
+</html>
